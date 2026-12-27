@@ -48,12 +48,12 @@ When a small-molecule drug locks into the catalytic pocket of PARP1, it **traps*
 
 ### What This Project Achieved
 Instead of relying on unverified claims or simulated shortcuts, **BioNova PARP1** established an auditable, end-to-end computer-aided discovery funnel:
-- 🧪 **Cleaned 932 Real Laboratory Molecules:** Extracted high-confidence experimental PARP1 $\text{IC}_{50}$ data from the Papyrus 2024 benchmark, filtering out all ambiguous non-$\text{IC}_{50}$ values.
+- 🧪 **Cleaned 932 Real Laboratory Molecules:** Extracted high-confidence experimental PARP1 data from the Papyrus 2024 benchmark, filtering out all ambiguous non-values.
 - 🧱 **Prevented Artificial Memorization:** Partitioned molecules based on strict **Bemis–Murcko molecular scaffolds** so the AI was evaluated exclusively on completely unseen chemical families (zero data leakage).
 - 🧠 **Trained a Deep Molecular Graph AI (ChemProp D-MPNN):** Learned how molecular bonds and atoms dictate potency, achieving strong prospective generalization ($\text{RMSE} = 0.621$, Pearson $r = 0.744$).
 - 🔍 **Screened 10,000 Real PubChem Compounds:** Screened 10k target-relevant drug candidates in 27 seconds, picking the Top 50 diverse leads for physical 3D docking.
 - 🎯 **Enforced a Strict Crystallographic Docking Gate:** Validated our docking simulation against the FDA-approved reference drug **Olaparib** in PDB `7KK4`, reproducing its exact experimental 3D shape with an ultra-accurate **$1.419\text{ \AA}$ RMSD** (passing the $\le 2.0\text{ \AA}$ scientific requirement).
-- 🧬 **RDKit Rule-Based Lead Optimization:** Executed deterministic medicinal chemistry transformations across the top leads (bioisosteric shifts, strategic fluorination, conformational rigidification), identifying an optimized analogue (`PUBCHEM_71550931_OPT4`) with a superior binding affinity of **$-12.17\text{ kcal/mol}$** ($\Delta\text{Affinity} = -1.06\text{ kcal/mol}$ gain).
+- 🧬 **RDKit Rule-Based Lead Optimization:** Executed deterministic medicinal chemistry transformations across the top leads (bioisosteric shifts, strategic fluorination, conformational rigidification), identifying an optimized analogue (`PUBCHEM_71550931_OPT4`) with a superior binding affinity of **-12.17 kcal/mol** ($\Delta\text{Affinity} = -1.06\text{ kcal/mol}$ gain).
 - 🛡️ **Comprehensive Preclinical Safety Profiling (ADMET-AI):** Evaluated 106 absorption, distribution, metabolism, and safety endpoints, confirming excellent oral solubility and low cardiotoxic liability ($\text{hERG} < 0.30$).
 
 ---
